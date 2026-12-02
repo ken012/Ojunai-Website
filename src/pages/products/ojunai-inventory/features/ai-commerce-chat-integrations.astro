@@ -254,9 +254,12 @@ const trustBullets = [
 
 // ---------- Pricing teaser ----------
 const pricingTeaserRows = [
-  { name: 'Starter',  price: 'Free',        blurb: 'Try the assistant — read-only queries, 1 store, 15 actions/month.' },
-  { name: 'Pro',      price: 'From $69.99', blurb: 'Full write access, reorder forecasting, purchase orders, analytics, multi-store.', featured: true },
-  { name: 'Scale',    price: 'From $149.99',blurb: 'Multi-user roles, unlimited Telegram + Messenger, 2,000 WhatsApp actions/mo, advanced automation and audit logs.' },
+  { name: 'Starter',    price: 'Free',          blurb: 'Inventory, sales and expense tracking, basic reports, 1 user. 15 Assistant actions/mo on Telegram + Messenger; WhatsApp with a pack (from $5/mo).' },
+  { name: 'Lite',       price: '$11.99/mo',     blurb: 'Debt & loan tracking, customer records, receipts. Telegram + Messenger 500 actions/mo · 100 WhatsApp actions/mo included · 1 user.' },
+  { name: 'Operator',   price: '$28.99/mo',     blurb: 'Manual payment tracking, basic insights, email receipts. Telegram + Messenger 1,500 actions/mo · 300 WhatsApp actions/mo included · 2 users.' },
+  { name: 'Pro',        price: '$69.99/mo',     blurb: 'Advanced analytics, profit tracking, data export, CSV imports, automation alerts. Telegram + Messenger 4,000 actions/mo · 800 WhatsApp actions/mo included · 3 users.', featured: true },
+  { name: 'Scale',      price: '$149.99/mo',    blurb: 'Multi-user collaboration, multi-location, custom branding, 90-day audit logs. Unlimited Telegram + Messenger · 2,000 WhatsApp actions/mo included · 6 users.' },
+  { name: 'Enterprise', price: 'Custom',        blurb: 'API access, custom integrations, dedicated onboarding, 10+ users. Unlimited Telegram + Messenger, custom WhatsApp volume. Contact sales.' },
 ];
 
 // ---------- Comparison strip ----------
@@ -342,7 +345,7 @@ const faqs = [
   },
   {
     q: 'How is it priced?',
-    a: 'Starter is free with read-only queries and 15 actions/month. Pro (from $69.99/mo) unlocks full write access, reorder forecasting, purchase orders, and multi-store. Scale (from $149.99/mo) adds team roles, unlimited Telegram + Messenger and 2,000 WhatsApp actions a month. See the full breakdown on the pricing page.',
+    a: 'Starter is free, with 15 Assistant actions a month on Telegram + Messenger (WhatsApp with a pack from $5/mo). Lite ($11.99/mo), Operator ($28.99/mo), Pro ($69.99/mo) and Scale ($149.99/mo) include 500 / 1,500 / 4,000 / unlimited Telegram + Messenger actions and 100 / 300 / 800 / 2,000 WhatsApp actions a month; WhatsApp packs from $5/mo add more. Enterprise is custom: email contact@ojunai.com. See the full breakdown on the pricing page.',
   },
 ];
 
@@ -359,7 +362,7 @@ const softwareSchema = {
     '@type': 'Offer',
     price: '0',
     priceCurrency: 'USD',
-    description: 'Starter plan free forever; Pro from $69.99/mo unlocks full write access and forecasting.',
+    description: 'Starter plan free forever; Lite $11.99/mo, Operator $28.99/mo, Pro $69.99/mo, Scale $149.99/mo; Enterprise custom. Paid plans include WhatsApp, Telegram and Messenger actions.',
   },
 };
 
@@ -818,7 +821,7 @@ const faqSchema = {
       <div class="section-header">
         <div class="section-label">Pricing</div>
         <h2>Free to try, priced to scale.</h2>
-        <p>Advanced features — reorder forecasting, purchase orders, analytics — unlock at Pro and Scale.</p>
+        <p>Every paid plan includes WhatsApp, Telegram and Messenger actions. Advanced analytics unlock at Pro; multi-user and multi-location at Scale.</p>
       </div>
       <div class="ci-pricing-teaser-grid">
         {pricingTeaserRows.map((row) => (
