@@ -28,32 +28,28 @@ const priceMatrix = {
     yearly:  { USD:'$1,499.90',GBP:'£1,199.90', CAD:'CA$1,899.90', NGN:'₦1,550,000', GHS:'GH₵15,490', KES:'KSh 134,990',  ZAR:'R25,490',  UGX:'USh 3,400,000' },
   },
 
-  // ===== WHATSAPP PACKS (subscription, attaches to any tier) =====
+  // ===== WHATSAPP PACKS (top-ups on the plan's included WhatsApp actions; any tier) =====
+  // Must match the app exactly. Annual = 10x monthly.
   waStart: {
-    monthly: { USD:'$9',   GBP:'£7',   CAD:'CA$11.99',  NGN:'₦9,500',   GHS:'GH₵95',    KES:'KSh 799',    ZAR:'R149',   UGX:'USh 20,500' },
-    yearly:  { USD:'$90',  GBP:'£70',  CAD:'CA$119.90', NGN:'₦95,000',  GHS:'GH₵950',   KES:'KSh 7,990',  ZAR:'R1,490', UGX:'USh 205,000' },
+    monthly: { USD:'$5', GBP:'£4', CAD:'CA$7', NGN:'₦5,000', GHS:'GH₵55', KES:'KSh 449', ZAR:'R85', UGX:'USh 11,500' },
+    yearly:  { USD:'$50', GBP:'£40', CAD:'CA$70', NGN:'₦50,000', GHS:'GH₵550', KES:'KSh 4,490', ZAR:'R850', UGX:'USh 115,000' },
   },
   waGrow: {
-    monthly: { USD:'$19',  GBP:'£15',  CAD:'CA$24.99',  NGN:'₦19,500',  GHS:'GH₵199',   KES:'KSh 1,699',  ZAR:'R329',   UGX:'USh 43,000' },
-    yearly:  { USD:'$190', GBP:'£150', CAD:'CA$249.90', NGN:'₦195,000', GHS:'GH₵1,990', KES:'KSh 16,990', ZAR:'R3,290', UGX:'USh 430,000' },
+    monthly: { USD:'$12', GBP:'£9', CAD:'CA$16', NGN:'₦12,000', GHS:'GH₵125', KES:'KSh 1,099', ZAR:'R209', UGX:'USh 27,000' },
+    yearly:  { USD:'$120', GBP:'£90', CAD:'CA$160', NGN:'₦120,000', GHS:'GH₵1,250', KES:'KSh 10,990', ZAR:'R2,090', UGX:'USh 270,000' },
   },
   waPro: {
-    monthly: { USD:'$39',  GBP:'£31',  CAD:'CA$49.99',  NGN:'₦39,999',  GHS:'GH₵399',   KES:'KSh 3,499',  ZAR:'R649',   UGX:'USh 89,000' },
-    yearly:  { USD:'$390', GBP:'£310', CAD:'CA$499.90', NGN:'₦399,990', GHS:'GH₵3,990', KES:'KSh 34,990', ZAR:'R6,490', UGX:'USh 890,000' },
+    monthly: { USD:'$25', GBP:'£19', CAD:'CA$33', NGN:'₦25,000', GHS:'GH₵259', KES:'KSh 2,249', ZAR:'R419', UGX:'USh 57,000' },
+    yearly:  { USD:'$250', GBP:'£190', CAD:'CA$330', NGN:'₦250,000', GHS:'GH₵2,590', KES:'KSh 22,490', ZAR:'R4,190', UGX:'USh 570,000' },
   },
   waScale: {
-    monthly: { USD:'$79',  GBP:'£63',  CAD:'CA$99.99',  NGN:'₦82,000',  GHS:'GH₵829',   KES:'KSh 7,199',  ZAR:'R1,349', UGX:'USh 180,000' },
-    yearly:  { USD:'$790', GBP:'£630', CAD:'CA$999.90', NGN:'₦820,000', GHS:'GH₵8,290', KES:'KSh 71,990', ZAR:'R13,490',UGX:'USh 1,800,000' },
+    monthly: { USD:'$49', GBP:'£39', CAD:'CA$65', NGN:'₦49,000', GHS:'GH₵519', KES:'KSh 4,499', ZAR:'R839', UGX:'USh 112,000' },
+    yearly:  { USD:'$490', GBP:'£390', CAD:'CA$650', NGN:'₦490,000', GHS:'GH₵5,190', KES:'KSh 44,990', ZAR:'R8,390', UGX:'USh 1,120,000' },
   },
-  waUnlimited: {
-    monthly: { USD:'$149',   GBP:'£119',   CAD:'CA$189.99',   NGN:'₦155,000',   GHS:'GH₵1,549',  KES:'KSh 13,499',  ZAR:'R2,549',  UGX:'USh 340,000' },
-    yearly:  { USD:'$1,490', GBP:'£1,190', CAD:'CA$1,899.90', NGN:'₦1,550,000', GHS:'GH₵15,490', KES:'KSh 134,990', ZAR:'R25,490', UGX:'USh 3,400,000' },
+  waMax: {
+    monthly: { USD:'$89', GBP:'£71', CAD:'CA$118', NGN:'₦89,000', GHS:'GH₵925', KES:'KSh 7,999', ZAR:'R1,499', UGX:'USh 203,000' },
+    yearly:  { USD:'$890', GBP:'£710', CAD:'CA$1,180', NGN:'₦890,000', GHS:'GH₵9,250', KES:'KSh 79,990', ZAR:'R14,990', UGX:'USh 2,030,000' },
   },
-
-  // ===== PAYG TOP-UPS (one-time, same prices across WhatsApp + T+M) =====
-  topupBoost:  { USD:'$5',  GBP:'£4',  CAD:'CA$6.99',  NGN:'₦4,999',  GHS:'GH₵49',  KES:'KSh 449',   ZAR:'R89',  UGX:'USh 11,000' },
-  topupTopUp:  { USD:'$10', GBP:'£8',  CAD:'CA$12.99', NGN:'₦9,999',  GHS:'GH₵99',  KES:'KSh 899',   ZAR:'R179', UGX:'USh 22,000' },
-  topupPower:  { USD:'$20', GBP:'£16', CAD:'CA$25.99', NGN:'₦19,999', GHS:'GH₵199', KES:'KSh 1,799', ZAR:'R339', UGX:'USh 45,000' },
 
   // ===== À LA CARTE ADD-ONS (USD-anchored; locals approximate-FX) =====
   exportHub:         { USD:'$10',    GBP:'£8',     CAD:'CA$12.99', NGN:'₦15,000', GHS:'GH₵120', KES:'KSh 1,300', ZAR:'R185', UGX:'USh 37,500' },
@@ -67,15 +63,15 @@ const priceMatrix = {
   customDashboards:  { USD:'$7.99',  GBP:'£6.39',  CAD:'CA$9.99',  NGN:'₦12,000', GHS:'GH₵95',  KES:'KSh 1,050', ZAR:'R148', UGX:'USh 30,000' },
   opsProPack:        { USD:'$14.99', GBP:'£11.99', CAD:'CA$18.99', NGN:'₦22,500', GHS:'GH₵180', KES:'KSh 1,950', ZAR:'R278', UGX:'USh 56,250' },
 
-  // ===== BUNDLE EXAMPLES (sum of tier + WhatsApp pack, locally rounded) =====
+  // ===== BUNDLE EXAMPLES (exact sum of tier + WhatsApp top-up pack) =====
   bundleSolo: {
-    monthly: { USD:'$20.99',  GBP:'£16.99', CAD:'CA$26.99',  NGN:'₦22,000',  GHS:'GH₵220',   KES:'KSh 1,899',  ZAR:'R349',   UGX:'USh 48,000' },
+    monthly: { USD:'$16.99',  GBP:'£13.99', CAD:'CA$21.99',  NGN:'₦17,500',  GHS:'GH₵180',   KES:'KSh 1,548',  ZAR:'R284',   UGX:'USh 39,000' },
   },
   bundleActive: {
-    monthly: { USD:'$47.99',  GBP:'£37.99', CAD:'CA$61.99',  NGN:'₦49,500',  GHS:'GH₵499',   KES:'KSh 4,299',  ZAR:'R829',   UGX:'USh 109,500' },
+    monthly: { USD:'$40.99',  GBP:'£31.99', CAD:'CA$52.99',  NGN:'₦41,999',  GHS:'GH₵424',   KES:'KSh 3,698',  ZAR:'R708',   UGX:'USh 93,500' },
   },
   bundleTeam: {
-    monthly: { USD:'$108.99', GBP:'£86.99', CAD:'CA$139.99', NGN:'₦112,500', GHS:'GH₵1,129', KES:'KSh 9,799',  ZAR:'R1,849', UGX:'USh 248,000' },
+    monthly: { USD:'$94.99',  GBP:'£74.99', CAD:'CA$122.99', NGN:'₦97,500',  GHS:'GH₵988',   KES:'KSh 8,548',  ZAR:'R1,618', UGX:'USh 216,000' },
   },
 };
 
@@ -107,6 +103,7 @@ const starterFlat = {
     'Basic reports',
     '1 user',
     '15 total Assistant actions/mo across Telegram and Messenger',
+    'WhatsApp with a pack (from $5/mo)',
   ],
   cta: { label: 'Start Free', href: 'https://app.ojunai.com/register' },
 };
@@ -114,8 +111,9 @@ const starterFlat = {
 // ====================================
 // PLANS (main 4-card grid — Lite/Operator/Pro/Scale)
 // ====================================
-// Multi-channel framing: Telegram + Messenger included with quotas; WhatsApp
-// is a separate per-pack subscription (no longer in tier inclusions).
+// Multi-channel framing: Telegram, Messenger and WhatsApp included with monthly
+// quotas (WhatsApp: Lite 100, Operator 300, Pro 800, Scale 2,000). WhatsApp
+// packs are top-ups on top of the plan's allowance.
 const plans = [
   {
     id: 'lite',
@@ -129,7 +127,7 @@ const plans = [
       'Debt & loan tracking',
       'Customer records',
       'Telegram + Messenger: 500 actions/mo',
-      '15 free WhatsApp actions/mo · pack from $9/mo for more',
+      '100 WhatsApp actions/mo included · packs from $5/mo add more',
       '1 user',
       'Receipt generation',
     ],
@@ -148,7 +146,7 @@ const plans = [
       'Manual payment tracking',
       'Basic insights',
       'Telegram + Messenger: 1,500 actions/mo',
-      '15 free WhatsApp actions/mo · pack from $9/mo for more',
+      '300 WhatsApp actions/mo included · packs from $5/mo add more',
       '2 users',
       'Email receipts (Basic)',
     ],
@@ -171,7 +169,7 @@ const plans = [
       'CSV imports + bulk price updates',
       'Automation alerts',
       'Telegram + Messenger: 4,000 actions/mo',
-      '15 free WhatsApp actions/mo · pack from $9/mo for more',
+      '800 WhatsApp actions/mo included · packs from $5/mo add more',
       '3 users',
       'Branded PDF receipts',
     ],
@@ -195,7 +193,7 @@ const plans = [
       'Bulk price updates',
       'Custom business branding',
       'Telegram + Messenger: Unlimited',
-      '15 free WhatsApp actions/mo · pack from $9/mo for more',
+      '2,000 WhatsApp actions/mo included · packs from $5/mo add more',
       '6 users · Priority support',
       'Audit logs up to 90 days',
     ],
@@ -215,7 +213,7 @@ const enterprise = {
     'Dedicated onboarding',
     '10+ users, negotiable',
     'Extended audit log retention',
-    'Unlimited Telegram + Messenger + WhatsApp',
+    'Unlimited Telegram + Messenger · custom WhatsApp volume',
   ],
 };
 
@@ -236,11 +234,11 @@ const compareCategories = [
     ],
   },
   {
-    name: 'Channels (Telegram + Messenger included; WhatsApp via pack)',
+    name: 'Channels (Telegram, Messenger and WhatsApp included)',
     rows: [
       { feature: 'Telegram + Messenger actions/mo', cells: ['15 (T+M only)', '500', '1,500', '4,000', 'Unlimited', 'Unlimited'] },
-      { feature: 'Free WhatsApp actions/mo',   cells: ['—', '15', '15', '15', '15', 'Unlimited'] },
-      { feature: 'WhatsApp pack add-on',       cells: ['Available', 'Available', 'Available', 'Available', 'Available', 'Included'] },
+      { feature: 'WhatsApp actions/mo included', cells: ['— (pack)', '100', '300', '800', '2,000', 'Custom'] },
+      { feature: 'WhatsApp top-up packs',      cells: ['Available', 'Available', 'Available', 'Available', 'Available', 'Custom'] },
     ],
   },
   {
@@ -292,30 +290,14 @@ const compareCategories = [
 ];
 
 // ====================================
-// WHATSAPP PACKS (subscription, attaches to any tier)
+// WHATSAPP PACKS (top-ups; attach to any tier)
 // ====================================
 const whatsappPacks = [
-  { id:'start',     name:'Start',     priceKey:'waStart',     actions:'100 actions/mo' },
-  { id:'grow',      name:'Grow',      priceKey:'waGrow',      actions:'300 actions/mo' },
-  { id:'pro',       name:'Pro',       priceKey:'waPro',       actions:'800 actions/mo', featured: true, badge: 'Most Popular' },
-  { id:'scale',     name:'Scale',     priceKey:'waScale',     actions:'2,000 actions/mo' },
-  { id:'unlimited', name:'Unlimited', priceKey:'waUnlimited', actions:'Unlimited actions/mo' },
-];
-
-// ====================================
-// PAYG TOP-UPS (one-time)
-// Same prices across both channel groups; T+M packs deliver 5× more actions.
-// ====================================
-const waTopUps = [
-  { name:'Boost',  actions:'+50 actions',  priceKey:'topupBoost' },
-  { name:'Top-Up', actions:'+120 actions', priceKey:'topupTopUp' },
-  { name:'Power',  actions:'+300 actions', priceKey:'topupPower' },
-];
-
-const tmTopUps = [
-  { name:'Boost',  actions:'+250 actions',   priceKey:'topupBoost' },
-  { name:'Top-Up', actions:'+600 actions',   priceKey:'topupTopUp' },
-  { name:'Power',  actions:'+1,500 actions', priceKey:'topupPower' },
+  { id:'start',     name:'Start',     priceKey:'waStart',     actions:'+100 actions/mo' },
+  { id:'grow',      name:'Grow',      priceKey:'waGrow',      actions:'+300 actions/mo' },
+  { id:'pro',       name:'Pro',       priceKey:'waPro',       actions:'+800 actions/mo', featured: true, badge: 'Most Popular' },
+  { id:'scale',     name:'Scale',     priceKey:'waScale',     actions:'+2,000 actions/mo' },
+  { id:'max',       name:'Max',       priceKey:'waMax',       actions:'+5,000 actions/mo' },
 ];
 
 // ====================================
@@ -350,20 +332,20 @@ const bundleExamples = [
     title: 'Solo merchant, casual WhatsApp',
     composition: 'Lite + WhatsApp Start',
     priceKey: 'bundleSolo',
-    note: '$11.99 tier + $9 WhatsApp pack',
+    note: '$11.99 tier (100 WhatsApp actions) + $5 Start pack = 200 a month',
   },
   {
     title: 'Active solo merchant',
     composition: 'Operator + WhatsApp Grow',
     priceKey: 'bundleActive',
-    note: '$28.99 tier + $19 WhatsApp pack',
+    note: '$28.99 tier (300 WhatsApp actions) + $12 Grow pack = 600 a month',
     featured: true,
   },
   {
     title: 'Small team scaling',
     composition: 'Pro + WhatsApp Pro',
     priceKey: 'bundleTeam',
-    note: '$69.99 tier + $39 WhatsApp pack',
+    note: '$69.99 tier (800 WhatsApp actions) + $25 Pro pack = 1,600 a month',
   },
 ];
 
@@ -373,19 +355,19 @@ const bundleExamples = [
 const faqs = [
   {
     q: 'How does the free Starter plan work?',
-    a: 'Starter is free forever — no credit card required. You get core inventory tracking, sales logging, expense tracking, basic reports, and 15 total Assistant actions per month across Telegram, Messenger, or WhatsApp combined. Upgrade any time when you need more capacity, debt tracking, multi-user, or advanced reports.',
+    a: 'Starter is free forever — no credit card required. You get core inventory tracking, sales logging, expense tracking, basic reports, and 15 Assistant actions per month on Telegram and Messenger. WhatsApp on Starter needs a WhatsApp pack (from $5/mo); every paid plan includes WhatsApp actions. Upgrade any time when you need more capacity, debt tracking, multi-user, or advanced reports.',
   },
   {
     q: 'What\'s a "business action"?',
     a: 'A business action is one operational interaction with the Assistant on any channel — recording a sale, adding stock, logging an expense, requesting a report, sending a receipt, or any equivalent task. Reading-only queries (like "what\'s my stock?") count as actions when they trigger a response. Casual chat and clarifications usually don\'t.',
   },
   {
-    q: 'Why does WhatsApp need its own pack while Telegram & Messenger are included in tiers?',
-    a: 'Telegram and Messenger don\'t charge per-message fees. WhatsApp does — Meta charges per conversation, which we have to pass through. Every paid tier still includes 15 free WhatsApp actions/mo so you can try it out without committing. Beyond that, you buy a WhatsApp pack ($9–$149/mo) sized to your volume. The pack model keeps tier pricing fair while letting heavy WhatsApp users pay only for what they need.',
+    q: 'How much WhatsApp is included in each plan?',
+    a: 'Every paid plan includes WhatsApp actions each month: Lite 100, Operator 300, Pro 800, Scale 2,000. If you need more, add a WhatsApp pack ($5–$89/mo, 100 to 5,000 extra actions); it tops up your plan\'s allowance. Starter doesn\'t include WhatsApp, but any pack turns it on.',
   },
   {
     q: 'What happens when I run out of monthly actions?',
-    a: 'The Assistant for that channel pauses and you receive a notification. You can buy a one-time top-up pack any time (Boost / Top-Up / Power), upgrade your tier, or upgrade your WhatsApp pack. The dashboard stays fully usable regardless.',
+    a: 'The Assistant for that channel pauses and you receive a notification. You can upgrade your tier, or add or upgrade a WhatsApp pack. The dashboard stays fully usable regardless.',
   },
   {
     q: 'What about Voice AI?',
@@ -413,11 +395,11 @@ const faqs = [
   },
   {
     q: 'Can I get a custom Enterprise plan?',
-    a: 'Yes. Enterprise covers 10+ users, multi-region rollouts, unlimited channel capacity (Telegram, Messenger, WhatsApp), dedicated onboarding, API access, and SLA-backed support. Email contact@ojunai.com to start.',
+    a: 'Yes. Enterprise covers 10+ users, multi-region rollouts, unlimited Telegram and Messenger, custom WhatsApp volume, dedicated onboarding, API access, and SLA-backed support. Email contact@ojunai.com to start.',
   },
   {
     q: 'Is there a discount for annual billing?',
-    a: 'Annual billing is available on every paid tier and every WhatsApp pack with a discount equivalent to 2 months free (10× monthly). Toggle Monthly ↔ Yearly at the top of the page.',
+    a: 'Annual billing is available on every paid tier and every WhatsApp pack with a discount equivalent to 2 months free (10× monthly). Annual plans get their WhatsApp allowance every month. Toggle Monthly ↔ Yearly at the top of the page.',
   },
 ];
 
@@ -516,7 +498,7 @@ const faqSchema = {
             >
               {p.cta.label}
             </a>
-            <p class="price-card-v2-cta-note">No credit card required. WhatsApp pack and Voice AI sold separately.</p>
+            <p class="price-card-v2-cta-note">No credit card required. WhatsApp packs and Voice AI available as add-ons.</p>
           </div>
         ))}
       </div>
@@ -559,13 +541,13 @@ const faqSchema = {
     </div>
   </section>
 
-  <!-- ADD WHATSAPP TO ANY PLAN -->
+  <!-- WHATSAPP TOP-UP PACKS -->
   <section class="pricing-wa-packs-section" id="whatsapp">
     <div class="container">
       <div class="section-header">
         <div class="section-label">WhatsApp Packs</div>
-        <h2>Add WhatsApp to any plan</h2>
-        <p>WhatsApp Business has per-conversation Meta fees we pass through. Pick the pack that fits your volume — works with any tier including Starter.</p>
+        <h2>Need more WhatsApp? Top up any plan</h2>
+        <p>Every paid plan includes WhatsApp actions. Packs add more each month on top of your plan, and they work with any tier, including Starter.</p>
       </div>
 
       <div class="wa-packs-grid">
@@ -590,10 +572,10 @@ const faqSchema = {
   <section class="pricing-channel-note-section">
     <div class="container">
       <aside class="pricing-channel-note">
-        <h3>Why Telegram & Messenger get more actions than WhatsApp</h3>
+        <h3>Why Telegram & Messenger get bigger quotas</h3>
         <p>
-          Telegram and Messenger don't charge per-message fees. WhatsApp does — Meta charges per conversation, which we pass through.
-          We pass the cost difference on to you: Telegram + Messenger quotas are <strong>5× larger</strong> than WhatsApp at every tier,
+          WhatsApp replies are free inside Meta's 24-hour window, but WhatsApp is still the channel that costs us most to run,
+          so Telegram + Messenger quotas are <strong>5× larger</strong> than WhatsApp at every tier,
           and <strong>unlimited at Scale</strong>.
         </p>
       </aside>
@@ -606,7 +588,7 @@ const faqSchema = {
       <div class="section-header">
         <div class="section-label">Popular combinations</div>
         <h2>Bundle examples</h2>
-        <p>Tier + WhatsApp pack, all-in monthly cost.</p>
+        <p>Tier (with its included WhatsApp actions) + a top-up pack, all-in monthly cost.</p>
       </div>
 
       <div class="pricing-bundles-grid">
@@ -668,53 +650,6 @@ const faqSchema = {
             ))}
           </tbody>
         </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- PAY-AS-YOU-GO TOP-UPS — tabbed -->
-  <section class="pricing-payg-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Pay-as-you-go</div>
-        <h2>Top-ups when you need them</h2>
-        <p>One-time top-ups when you exceed your monthly cap. Same price, more actions on Telegram + Messenger.</p>
-      </div>
-
-      <div class="payg-tabs" role="tablist" aria-label="Top-up channel">
-        <button type="button" class="payg-tab payg-tab-active" data-payg-tab="wa" role="tab" aria-selected="true">WhatsApp top-ups</button>
-        <button type="button" class="payg-tab" data-payg-tab="tm" role="tab" aria-selected="false">Telegram + Messenger top-ups</button>
-      </div>
-
-      <div class="payg-panel" data-payg-panel="wa">
-        <div class="payg-grid">
-          {waTopUps.map((p) => (
-            <div class="payg-card">
-              <div class="payg-card-name">{p.name}</div>
-              <div class="payg-card-actions">{p.actions}</div>
-              <div class="payg-card-price">
-                <span data-price-id={p.priceKey}>{priceMatrix[p.priceKey].USD}</span>
-              </div>
-              <div class="js-usd-ref" data-price-id={p.priceKey} hidden>≈ {priceMatrix[p.priceKey].USD} USD</div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div class="payg-panel" data-payg-panel="tm" hidden>
-        <div class="payg-grid">
-          {tmTopUps.map((p) => (
-            <div class="payg-card">
-              <div class="payg-card-name">{p.name}</div>
-              <div class="payg-card-actions">{p.actions}</div>
-              <div class="payg-card-price">
-                <span data-price-id={p.priceKey}>{priceMatrix[p.priceKey].USD}</span>
-              </div>
-              <div class="js-usd-ref" data-price-id={p.priceKey} hidden>≈ {priceMatrix[p.priceKey].USD} USD</div>
-            </div>
-          ))}
-        </div>
-        <p class="payg-note">Same price, 5× more actions than the WhatsApp tab — because Telegram and Messenger don't charge per-message fees.</p>
       </div>
     </div>
   </section>

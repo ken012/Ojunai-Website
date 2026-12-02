@@ -1,9 +1,9 @@
 ---
 /**
  * Homepage pricing teaser. Four-card grid for Lite / Operator / Pro / Scale
- * plus a flat Starter card below. Multi-channel framing — Telegram +
- * Messenger included with quotas; WhatsApp via a separate per-pack
- * subscription. See /pricing for full structure.
+ * plus a flat Starter card below. Multi-channel framing — Telegram,
+ * Messenger and WhatsApp included with monthly quotas; WhatsApp packs are
+ * top-ups on any tier. See /pricing for full structure.
  *
  * Currency choice shares the `ojunai-currency` localStorage key with
  * /pricing so a selection on either page persists across both.
@@ -34,7 +34,7 @@ const starterFlat = {
   label: 'Starter',
   priceText: 'Free',
   sub: 'For individuals just getting started',
-  features: ['Inventory tracking', 'Sales logging', 'Expense tracking', 'Basic reports', '1 user', '15 actions/mo across Telegram + Messenger'],
+  features: ['Inventory tracking', 'Sales logging', 'Expense tracking', 'Basic reports', '1 user', '15 actions/mo across Telegram + Messenger', 'WhatsApp with a pack (from $5/mo)'],
   cta: { label: 'Start Free', href: 'https://app.ojunai.com/register' },
 };
 
@@ -50,7 +50,7 @@ const plans = [
       'Debt & loan tracking',
       'Customer records',
       'Telegram + Messenger: 500/mo',
-      '15 free WhatsApp actions/mo · pack from $9 for more',
+      '100 WhatsApp actions/mo included · packs from $5 add more',
       '1 user',
     ],
     cta: { label: 'Start free 14-day trial', href: 'https://app.ojunai.com/register?plan=lite', external: true },
@@ -67,7 +67,7 @@ const plans = [
       'Manual payment tracking',
       'Basic insights',
       'Telegram + Messenger: 1,500/mo',
-      '15 free WhatsApp actions/mo · pack from $9 for more',
+      '300 WhatsApp actions/mo included · packs from $5 add more',
       'Email receipts',
     ],
     cta: { label: 'Start free 14-day trial', href: 'https://app.ojunai.com/register?plan=operator', external: true },
@@ -83,7 +83,7 @@ const plans = [
       'Everything in Operator',
       'Advanced analytics & profit tracking',
       'Telegram + Messenger: 4,000/mo',
-      '15 free WhatsApp actions/mo · pack from $9 for more',
+      '800 WhatsApp actions/mo included · packs from $5 add more',
       '3 users',
       'Branded PDF receipts',
     ],
@@ -101,7 +101,7 @@ const plans = [
       'Everything in Pro',
       'Multi-user + multi-location',
       'Telegram + Messenger: Unlimited',
-      '15 free WhatsApp actions/mo · pack from $9 for more',
+      '2,000 WhatsApp actions/mo included · packs from $5 add more',
       '6 users · Priority support',
       'Branded receipts + audit logs',
     ],

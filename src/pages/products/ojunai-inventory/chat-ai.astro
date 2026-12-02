@@ -60,7 +60,7 @@ const setup = [
   {
     n: '01',
     title: 'Pick a paid tier',
-    body: 'Chat AI is included on Lite, Operator, Pro, and Scale plans with Telegram + Messenger quotas built in. WhatsApp is via a separate pack. 14-day free Operator trial covers Telegram + Messenger.',
+    body: 'Chat AI is included on Lite, Operator, Pro, and Scale plans with Telegram, Messenger and WhatsApp actions built in (WhatsApp: 100–2,000 a month by plan; packs add more). The 14-day free Operator trial includes 300 WhatsApp actions.',
   },
   {
     n: '02',
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     q: "How do channel quotas work — Telegram & Messenger vs WhatsApp?",
-    a: "Telegram and Messenger have a combined monthly action quota per tier (Lite 500, Operator 1,500, Pro 4,000, Scale unlimited) because those channels don't charge per-message fees. WhatsApp is metered separately — Meta charges per conversation, so you buy a WhatsApp pack ($9–$149/mo) that fits your volume. Pick one or both. See /pricing for the full breakdown.",
+    a: "Each paid tier includes a monthly Telegram + Messenger quota (Lite 500, Operator 1,500, Pro 4,000, Scale unlimited) and a WhatsApp allowance (Lite 100, Operator 300, Pro 800, Scale 2,000). Need more WhatsApp? Add a pack ($5–$89/mo, 100 to 5,000 extra actions). See /pricing.",
   },
   {
     q: "Is my chat history private?",
@@ -114,7 +114,7 @@ const productSchema = {
   brand: { '@type': 'Brand', name: 'Ojunai' },
   offers: {
     '@type': 'Offer',
-    description: 'Included on Lite, Operator, Pro, and Scale plans. Telegram + Messenger quotas built in; WhatsApp via a separate pack from $9/mo.',
+    description: 'Included on Lite, Operator, Pro, and Scale plans. Telegram, Messenger and WhatsApp actions built in; WhatsApp top-up packs from $5/mo.',
   },
 };
 
@@ -166,7 +166,7 @@ const faqSchema = {
           <a href="/products/ojunai-inventory/pricing" class="wa-hero-link">See pricing →</a>
         </div>
         <p class="wa-hero-meta">
-          Built into every paid tier · Telegram + Messenger included · WhatsApp via pack ($9–$149/mo)
+          Built into every paid tier · Telegram, Messenger and WhatsApp included · WhatsApp top-ups from $5/mo
         </p>
       </div>
 
@@ -429,8 +429,8 @@ const faqSchema = {
           <p>
             Chat AI is included on <strong>Lite, Operator, Pro, and Scale</strong>.
             <strong>Telegram and Messenger quotas are built in</strong> (500 / 1,500 / 4,000 / Unlimited
-            actions per month). <strong>WhatsApp is a separate pack</strong> ($9–$149/mo) that attaches
-            to any tier — pick the volume that fits.
+            actions per month). <strong>WhatsApp is included too</strong> (100 / 300 / 800 / 2,000 actions
+            per month), and packs ($5–$89/mo) top it up on any tier.
           </p>
 
           <div class="wa-pricing-summary">
@@ -439,12 +439,12 @@ const faqSchema = {
               <span>Included with every paid tier · 500 → Unlimited actions/mo</span>
             </div>
             <div class="wa-pricing-summary-row">
-              <strong>WhatsApp pack</strong>
-              <span>$9, $19, $39, $79, or $149/mo · attaches to any tier including Starter</span>
+              <strong>WhatsApp</strong>
+              <span>Included: 100 → 2,000 actions/mo by plan · top-up packs $5, $12, $25, $49 or $89/mo, any tier including Starter</span>
             </div>
             <div class="wa-pricing-summary-row">
               <strong>Starter (free)</strong>
-              <span>15 total actions/mo across any channel — perfect for trying Chat AI out</span>
+              <span>15 Telegram + Messenger actions/mo; add a WhatsApp pack to use WhatsApp</span>
             </div>
           </div>
 
